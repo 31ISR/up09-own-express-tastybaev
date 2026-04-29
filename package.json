@@ -1,19 +1,19 @@
 {
-  "name": "up09-own-express-tastybaev",
-  "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "name":"battlefield6",
+  "version":"1.0.0",
   "scripts": {
-    "start": "node index.js"
+    "start": "node app.js",
+    "seed":"node db/seed.js"
   },
 
-  "dependencies": {
-    "dotenv": "^16.0.3",
-    "cors": "^2.8.5",
-    "helmet": "2.0.1",
+    "dependencies": {
     "bcrypt": "^6.0.0",
     "better-sqlite3": "^12.9.0",
-    "express.js": "^1.0.0",
+    "cor": "^0.0.0",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "helmet": "^8.1.0",
     "jsonwebtoken": "^9.0.3"
   }
 }

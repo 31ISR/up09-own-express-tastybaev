@@ -39,7 +39,3 @@ router.delete('/comments/:id', authenticate,(req,res)=>{
 });
 
 module.exports=router;
-
-
-
-
